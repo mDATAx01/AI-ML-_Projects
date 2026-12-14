@@ -1,6 +1,6 @@
 """Compare ML models using 1W WFV (walk-forward validation).
 
-Run from the repo root: python scripts/compare_models.py
+Run from the project directory: python scripts/compare_models.py
 Reuse data loading and FE (feature engineering) from analyze_prices.py.
 Exploratory comparison: these dates were already used to evaluate Ridge.
 Publication lags are not modeled.

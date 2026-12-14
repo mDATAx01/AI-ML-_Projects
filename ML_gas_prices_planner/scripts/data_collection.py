@@ -1,6 +1,6 @@
 """Collect France's latest year of weekly Eurosuper 95 prices including taxes.
 
-Run from the repo root: python scripts/data_collection.py
+Run from the project directory: python scripts/data_collection.py
 Offline: python scripts/data_collection.py --workbook data/raw/oil_bulletin_history.xlsx
 """
 

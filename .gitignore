@@ -1,31 +1,15 @@
-# Python environments, bytecode, build artifacts
+# Shared local environments, caches and secrets
 .venv/
 venv/
 .collection_deps/
 __pycache__/
 *.py[cod]
-*.egg-info/
-build/
-dist/
-.pytest_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# Secrets and local config
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-.vscode/
-.idea/
 .DS_Store
 Thumbs.db
-
-# Reproducible downloads, processed datasets and generated outputs
-/data/raw/*
-!/data/raw/.gitkeep
-/data/processed/*
-!/data/processed/.gitkeep
-/outputs/*
-!/outputs/.gitkeep
+.vscode/
+.idea/

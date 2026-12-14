@@ -1,6 +1,6 @@
 """Explore French gasoline prices and evaluate one-week-ahead forecasts.
 
-Run from the repo root: python scripts/analyze_prices.py
+Run from the project directory: python scripts/analyze_prices.py
 Requires: pandas numpy matplotlib scikit-learn
 
 Forecasts assume the current observation has already been published. The CSV's
