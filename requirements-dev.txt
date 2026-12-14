@@ -1,0 +1,5 @@
+-r requirements.txt
+jupyterlab>=4,<5
+ipykernel>=6,<8
+seaborn>=0.13,<1
+statsmodels>=0.14,<1
