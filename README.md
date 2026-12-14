@@ -1,5 +1,7 @@
 # ML Gas Prices Planner
 
+Part of **AI-ML-_Projects**: personal projects related to AI using ML techniques.
+
 A Python ML project to forecast France's weekly Eurosuper 95 retail price, including taxes, in EUR/L. Start with price history, then assess whether political news adds predictive value through NLP.
 
 ## Status
