@@ -10,11 +10,6 @@ Personal projects related to AI using ML techniques.
 
 ## Getting started
 
-Open the project directory and follow its README:
-
-```bash
-cd ML_gas_prices_planner
-```
 
 Each project keeps its scripts, dependencies, docs and local data in its own folder.
 
