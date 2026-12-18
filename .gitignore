@@ -13,3 +13,7 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# IDFM project: publish the placeholder README only; retain work locally.
+/IDFM_delay_risk_predictor/*
+!/IDFM_delay_risk_predictor/README.md
